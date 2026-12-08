@@ -17,7 +17,6 @@ import Layout from '../components/layouts/article'
 import Section from '../components/section'
 import Paragraph from '../components/paragraph'
 import { ChevronRightIcon } from '@chakra-ui/icons'
-import { BioSection, BioYear } from '../components/bio'
 import { GridItem } from '../components/grid-item'
 import { IoLogoGithub } from 'react-icons/io5'
 
@@ -33,7 +32,7 @@ const Page = () => {
           mt="1.5em"
           mb="1.5em"
         >
-          Hello, I&apos;m a full-stack engineer based in Los Angeles!
+          Hi, I&apos;m a full-stack engineer based in Los Angeles!
         </Box>
         <Box display={{ md: 'flex' }}>
           <Box flexGrow={1}>
@@ -65,10 +64,10 @@ const Page = () => {
             Work
           </Heading>
           {' '}
-          <Section >
-            My team and personal projects focus in backend and
-            full stack web and mobile applications, utilizing
-            tools best suited to maximize the benifits of web 3.0 and cloud computing.
+          <Section>
+            I specialize in developing full-stack web and mobile applications that
+            leverage cutting-edge technologies and tools to harness the full potential
+            of AI, Web 3.0 and cloud computing.
           </Section>
           <Divider my={6} borderColor={useColorModeValue('black.500', 'gray.500')} />
           <Section>
@@ -96,26 +95,24 @@ const Page = () => {
           <Heading as="h3" variant="section-title">
             Bio
           </Heading>
-          <BioSection>
-            <BioYear>2022</BioYear>
-            Born in Los Angeles
-          </BioSection>
-          <BioSection>
-            <BioYear>2022</BioYear>
-            Began work as an independent contractor
-          </BioSection>
-          <BioSection>
-            <BioYear>2023</BioYear>
-            Completed Bachelor&apos;s of Science in Physics and Computer Science
-            at University of Southern California (USC)
-          </BioSection>
+          <Paragraph>Born in 2000.</Paragraph>
+          <Paragraph>
+            I possess extensive experience in the field of programming, having
+            dedicated almost a decade to mastering various programming languages
+            and technologies.
+          </Paragraph>
+          <Paragraph>
+            Furthermore, I have attained a Bachelor&apos;s of Science degree in
+            both Physics and Computer Science from the esteemed University of
+            Southern California (USC).
+          </Paragraph>
         </Section>
         <Section delay={0.3}>
           <Heading as="h3" variant="section-title">
             Hobbies
           </Heading>
           <Paragraph>
-            <Link href="/">Stage Tech</Link>, Yoga, Reading
+            Yoga, Reading
           </Paragraph>
         </Section>
         <Section delay={0.3}>
