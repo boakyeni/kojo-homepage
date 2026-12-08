@@ -6,8 +6,7 @@ import {
     ListItem,
     Divider,
     Text,
-    useColorModeValue,
-    HStack
+    useColorModeValue
   } from '@chakra-ui/react'
   import { ExternalLinkIcon } from '@chakra-ui/icons'
   import { Title, WorkImage, Meta } from '../../components/work'
@@ -37,16 +36,6 @@ import {
           <P>Hugo, Firebase, AdSense, Google Analytics </P>
           <Divider my={2} />
           <List ml={4} my={4}>
-            <ListItem>
-              <HStack spacing={0.25}>
-              <Meta>Website</Meta>
-              <Link
-                href="https://mate.care"
-              >
-                Mate <ExternalLinkIcon mx="2px" />
-              </Link>
-              </HStack>
-            </ListItem>
             <ListItem>
               <Meta>GitHub</Meta>
               <Link href="https://github.com/boakyeni/mate">
